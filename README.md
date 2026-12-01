@@ -20,11 +20,10 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
-###   5. Join BC and DC 
+###   1.Open the Virtual Lab and select Acceleration Analysis of Grashof Four Bar Mechanism
+###   2.2. Enter the given link lengths and input angle in the Variables section. 
+3. Click Play to simulate the mechanism and observe the position, velocity and acceleration diagrams.
+4. 4. Record the angular velocity, angular acceleration and linear acceleration values displayed in the simulation
 
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
 
