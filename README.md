@@ -19,9 +19,9 @@ DATE: 30/11/2026
 
 ## PROCEDURE:
 ###   1.Open the Virtual Lab and select Acceleration Analysis of Grashof Four Bar Mechanism
-###   2.2. Enter the given link lengths and input angle in the Variables section. 
-3. Click Play to simulate the mechanism and observe the position, velocity and acceleration diagrams.
-4. 4. Record the angular velocity, angular acceleration and linear acceleration values displayed in the simulation
+###   2.Enter the given link lengths and input angle in the Variables section. 
+###   3.Click Play to simulate the mechanism and observe the position, velocity and acceleration diagrams.
+###   4.Record the angular velocity, angular acceleration and linear acceleration values displayed in the simulation
 
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
 
@@ -47,8 +47,8 @@ DATE: 30/11/2026
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/15f7e50d-48
 
 
-### Name:
-### Register Number: 
+### Name:Ajay Krishnan s
+### Register Number: 26009479
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism.
